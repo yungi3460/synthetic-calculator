@@ -1,0 +1,23 @@
+body {
+    font-family: monospace;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+}
+
+pre {
+    background: #111;
+    color: #0f0;
+    padding: 20px;
+    display: inline-block;
+    text-align: left;
+    font-size: 18px;
+}
